@@ -1,0 +1,19 @@
+# Exclude dev/build caches and local data from Netlify uploads
+# (Netlify builds from repo; for drag-and-drop or CLI zips, this keeps uploads small)
+
+node_modules/
+.next/
+.pnpm-store/
+coverage/
+yarn.lock
+pnpm-lock.yaml
+package-lock.json
+.DS_Store
+*.log
+*.tsbuildinfo
+.vercel/
+.vscode/
+.env*
+.data/
+.git/
+.gitignore
